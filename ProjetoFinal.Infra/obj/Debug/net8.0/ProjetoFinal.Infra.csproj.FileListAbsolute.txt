@@ -1,0 +1,5 @@
+C:\Projeto Final\ProjetoFinal.Infra\obj\Debug\net8.0\ProjetoFinal.Infra.csproj.AssemblyReference.cache
+C:\Projeto Final\ProjetoFinal.Infra\obj\Debug\net8.0\ProjetoFinal.Infra.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projeto Final\ProjetoFinal.Infra\obj\Debug\net8.0\ProjetoFinal.Infra.AssemblyInfoInputs.cache
+C:\Projeto Final\ProjetoFinal.Infra\obj\Debug\net8.0\ProjetoFinal.Infra.AssemblyInfo.cs
+C:\Projeto Final\ProjetoFinal.Infra\obj\Debug\net8.0\ProjetoFinal.Infra.csproj.CoreCompileInputs.cache

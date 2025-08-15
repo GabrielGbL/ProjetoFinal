@@ -1,0 +1,4 @@
+C:\Projeto Final\ProjetFinal.Domain\obj\Debug\net8.0\ProjetoFinal.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projeto Final\ProjetFinal.Domain\obj\Debug\net8.0\ProjetoFinal.Domain.AssemblyInfoInputs.cache
+C:\Projeto Final\ProjetFinal.Domain\obj\Debug\net8.0\ProjetoFinal.Domain.AssemblyInfo.cs
+C:\Projeto Final\ProjetFinal.Domain\obj\Debug\net8.0\ProjetoFinal.Domain.csproj.CoreCompileInputs.cache

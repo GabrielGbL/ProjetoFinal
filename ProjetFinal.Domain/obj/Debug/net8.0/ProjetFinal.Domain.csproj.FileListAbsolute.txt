@@ -1,0 +1,11 @@
+C:\Projeto Final\ProjetFinal.Domain\bin\Debug\net8.0\ProjetFinal.Domain.deps.json
+C:\Projeto Final\ProjetFinal.Domain\bin\Debug\net8.0\ProjetFinal.Domain.dll
+C:\Projeto Final\ProjetFinal.Domain\bin\Debug\net8.0\ProjetFinal.Domain.pdb
+C:\Projeto Final\ProjetFinal.Domain\obj\Debug\net8.0\ProjetFinal.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projeto Final\ProjetFinal.Domain\obj\Debug\net8.0\ProjetFinal.Domain.AssemblyInfoInputs.cache
+C:\Projeto Final\ProjetFinal.Domain\obj\Debug\net8.0\ProjetFinal.Domain.AssemblyInfo.cs
+C:\Projeto Final\ProjetFinal.Domain\obj\Debug\net8.0\ProjetFinal.Domain.csproj.CoreCompileInputs.cache
+C:\Projeto Final\ProjetFinal.Domain\obj\Debug\net8.0\ProjetFinal.Domain.dll
+C:\Projeto Final\ProjetFinal.Domain\obj\Debug\net8.0\refint\ProjetFinal.Domain.dll
+C:\Projeto Final\ProjetFinal.Domain\obj\Debug\net8.0\ProjetFinal.Domain.pdb
+C:\Projeto Final\ProjetFinal.Domain\obj\Debug\net8.0\ref\ProjetFinal.Domain.dll

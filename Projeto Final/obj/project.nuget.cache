@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "V0G9xC6Kdlw=",
+  "success": true,
+  "projectFilePath": "C:\\Projeto Final\\Projeto Final\\Projeto Final.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\PC\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\9.0.7\\microsoft.extensions.dependencyinjection.9.0.7.nupkg.sha512",
+    "C:\\Users\\PC\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.7\\microsoft.extensions.dependencyinjection.abstractions.9.0.7.nupkg.sha512"
+  ],
+  "logs": []
+}
